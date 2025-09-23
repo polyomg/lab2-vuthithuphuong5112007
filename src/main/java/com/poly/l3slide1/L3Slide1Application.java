@@ -1,11 +1,13 @@
-package com.poly.lab1;
+package com.poly.l3slide1;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class Lab1Application {
+public class L3Slide1Application {
+
     public static void main(String[] args) {
-        SpringApplication.run(Lab1Application.class, args);
+        SpringApplication.run(L3Slide1Application.class, args);
     }
+
 }
