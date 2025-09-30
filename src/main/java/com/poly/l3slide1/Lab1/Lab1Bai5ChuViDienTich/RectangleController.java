@@ -28,8 +28,12 @@ public class RectangleController {
         double area = length * width;
         double perimeter = 2 * (length + width);
 
-        model.addAttribute("area", area);
-        model.addAttribute("perimeter", perimeter);
+        // Chuỗi hiển thị công thức
+        String areaExpr = length + " * " + width + " = " + area;
+        String periExpr = "2 * (" + length + " + " + width + ") = " + perimeter;
+
+        model.addAttribute("areaExpr", area);
+        model.addAttribute("periExpr", perimeter);
 
         return "/Lab1html/Demol1b5/rectangle";
     }

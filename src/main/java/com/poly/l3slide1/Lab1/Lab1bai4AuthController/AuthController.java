@@ -17,7 +17,7 @@ public class AuthController {
     // Hiển thị form
     @GetMapping("/l1b4form")
     public String form() {
-        return "/Lab1html/Demol1b4/login"; // trả về login.html
+        return "/Lab1html/Demol1b4/trangchu"; // trả về login.html
     }
 
     // Xử lý login
@@ -32,6 +32,6 @@ public class AuthController {
             model.addAttribute("message", "Đăng nhập thất bại!");
         }
 
-        return "/Lab1html/Demol1b4/login"; // quay lại trang login.html
+        return "/Lab1html/Demol1b4/trangchu"; // quay lại trang login.html
     }
 }
